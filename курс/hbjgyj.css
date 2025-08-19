@@ -1,0 +1,209 @@
+body {
+    background-color: #ffd9f0;
+    padding: 40px 40px 40px 40px;
+    font-family: "Montserrat", sans-serif;
+}
+ul,ol {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+.Main {
+    background-color: white;
+    display: flex;
+    flex-direction: row-reverse;
+    width: 1200px;
+    margin: 0 auto;
+}
+.content {
+ padding-left: 88px;
+ padding-top: 80px;
+ padding-right: 40px;
+ padding-bottom: 196px;
+ box-sizing: border-box;
+}
+.side {
+    background-color: rgba(255, 130, 168, 0.651);
+    padding-top: 40px;
+    padding-bottom: 40px;
+    box-sizing: border-box;
+    width: 370px;
+}
+.scontent {
+    padding-top: 40px;
+    padding-left: 40px;
+    padding-right: 40px;
+    box-sizing: border-box;
+}
+.tcontacts {
+    color: black;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+b {
+    color: black;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 24px;
+    margin-right: 8px;
+}
+a {
+color: #2979ff;
+font-size: 14px;
+font-weight: 400;
+line-height: 24px;
+text-decoration-line: underline;
+}
+.con {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+.mcontacts {
+    margin-bottom: 40px;
+
+}
+.tech {
+    margin-bottom: 40px;
+}
+.titletech {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: normal;
+    color: black;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+.techlist {
+    padding-left: 20px;
+}
+.itemtech {
+    color: black;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 24px;
+}
+.jobtitle {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 17px;
+    color: black;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+.surname {
+    color: black;
+    font-size: 45px;
+    font-weight: 700;
+    line-height: 55px;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+.aboutme {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 24px;
+    color: black;
+}
+.info {
+    margin-bottom: 40px;
+}
+.prtitle {
+    font-size: 22px;
+    font-weight: 700;
+    color: black;
+    line-height: 27px;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+.joblist {
+padding-left: 20px;
+}
+.pritem {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 24px;
+    color: black;
+}
+.projecta {
+    color: #2979ff;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 24px;
+    text-decoration-line: underline;
+}
+.projecttext {
+    color: black;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 24px;
+}
+.myprojectc {
+    margin-bottom: 40px;
+}
+.worktext {
+    color: black;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 27px;
+    margin-top: 0;margin-bottom: 8px;
+}
+.contentstext {
+    color: black;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    margin-bottom: 12px;
+    margin-top: 16px;
+}
+.bluetext {
+    color: #2979ff;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    margin-bottom: 12px;
+    margin-top: 0;
+}
+.timework {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 15px;
+    color: #7a7a7a;
+    margin-bottom: 8px;
+}
+.stick {
+    color: black;
+}
+.projectmain {
+    padding-left: 20px;
+}
+.projectlist {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 24px;
+
+}
+.edutitle {
+    color: black;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 27px;
+    margin-top: 40px;
+    margin-bottom: 8px;
+}
+.anblue {
+    color: #2979ff;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+.manage {
+margin-top: 0;
+margin-bottom: 8px;
+font-size: 14px;
+font-weight: 700;
+}
